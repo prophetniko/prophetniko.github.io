@@ -28,6 +28,27 @@ html * {
     margin-bottom: 8px;
 }
 
+
+.bio {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.bio img {
+    width: 10%;
+    height: auto;
+    object-fit: contain;
+}
+
+.bio-text {
+    flex: 1;
+}
+
+.contact {
+    margin-top: 20px;
+}
+
 main {
     flex: 1;
 }
